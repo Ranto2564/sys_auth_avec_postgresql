@@ -1,0 +1,614 @@
+[
+  {
+    "id": 1,
+    "header": "Page de couverture",
+    "type": "Page de couverture",
+    "status": "En cours",
+    "target": "18",
+    "limit": "5",
+    "reviewer": "Eddie Lake"
+  },
+  {
+    "id": 2,
+    "header": "Table des matières",
+    "type": "Table des matières",
+    "status": "Terminé",
+    "target": "29",
+    "limit": "24",
+    "reviewer": "Eddie Lake"
+  },
+  {
+    "id": 3,
+    "header": "Synthèse exécutive",
+    "type": "Narratif",
+    "status": "Terminé",
+    "target": "10",
+    "limit": "13",
+    "reviewer": "Eddie Lake"
+  },
+  {
+    "id": 4,
+    "header": "Approche technique",
+    "type": "Narratif",
+    "status": "Terminé",
+    "target": "27",
+    "limit": "23",
+    "reviewer": "Jamik Tashpulatov"
+  },
+  {
+    "id": 5,
+    "header": "Conception",
+    "type": "Narratif",
+    "status": "En cours",
+    "target": "2",
+    "limit": "16",
+    "reviewer": "Jamik Tashpulatov"
+  },
+  {
+    "id": 6,
+    "header": "Fonctionnalités",
+    "type": "Narratif",
+    "status": "En cours",
+    "target": "20",
+    "limit": "8",
+    "reviewer": "Jamik Tashpulatov"
+  },
+  {
+    "id": 7,
+    "header": "Intégration aux systèmes existants",
+    "type": "Narratif",
+    "status": "En cours",
+    "target": "19",
+    "limit": "21",
+    "reviewer": "Jamik Tashpulatov"
+  },
+  {
+    "id": 8,
+    "header": "Innovation et avantages",
+    "type": "Narratif",
+    "status": "Terminé",
+    "target": "25",
+    "limit": "26",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 9,
+    "header": "Présentation des solutions innovantes d'EMR",
+    "type": "Contenu technique",
+    "status": "Terminé",
+    "target": "7",
+    "limit": "23",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 10,
+    "header": "Algorithmes avancés et apprentissage automatique",
+    "type": "Narratif",
+    "status": "Terminé",
+    "target": "30",
+    "limit": "28",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 11,
+    "header": "Protocoles de communication adaptatifs",
+    "type": "Narratif",
+    "status": "Terminé",
+    "target": "9",
+    "limit": "31",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 12,
+    "header": "Avantages par rapport aux technologies actuelles",
+    "type": "Narratif",
+    "status": "Terminé",
+    "target": "12",
+    "limit": "0",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 13,
+    "header": "Performances passées",
+    "type": "Narratif",
+    "status": "Terminé",
+    "target": "22",
+    "limit": "33",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 14,
+    "header": "Commentaires clients et niveaux de satisfaction",
+    "type": "Narratif",
+    "status": "Terminé",
+    "target": "15",
+    "limit": "34",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 15,
+    "header": "Défis et solutions de mise en œuvre",
+    "type": "Narratif",
+    "status": "Terminé",
+    "target": "3",
+    "limit": "35",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 16,
+    "header": "Mesures de sécurité et politiques de protection des données",
+    "type": "Narratif",
+    "status": "En cours",
+    "target": "6",
+    "limit": "36",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 17,
+    "header": "Évolutivité et préparation pour l'avenir",
+    "type": "Narratif",
+    "status": "Terminé",
+    "target": "4",
+    "limit": "37",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 18,
+    "header": "Analyse coûts-avantages",
+    "type": "Langage simple",
+    "status": "Terminé",
+    "target": "14",
+    "limit": "38",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 19,
+    "header": "Formation des utilisateurs et expérience d'intégration",
+    "type": "Narratif",
+    "status": "Terminé",
+    "target": "17",
+    "limit": "39",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 20,
+    "header": "Feuille de route du développement futur",
+    "type": "Narratif",
+    "status": "Terminé",
+    "target": "11",
+    "limit": "40",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 21,
+    "header": "Présentation de l'architecture système",
+    "type": "Contenu technique",
+    "status": "En cours",
+    "target": "24",
+    "limit": "18",
+    "reviewer": "Maya Johnson"
+  },
+  {
+    "id": 22,
+    "header": "Plan de gestion des risques",
+    "type": "Narratif",
+    "status": "Terminé",
+    "target": "15",
+    "limit": "22",
+    "reviewer": "Carlos Rodriguez"
+  },
+  {
+    "id": 23,
+    "header": "Documentation de conformité",
+    "type": "Juridique",
+    "status": "En cours",
+    "target": "31",
+    "limit": "27",
+    "reviewer": "Sarah Chen"
+  },
+  {
+    "id": 24,
+    "header": "Documentation de l'API",
+    "type": "Contenu technique",
+    "status": "Terminé",
+    "target": "8",
+    "limit": "12",
+    "reviewer": "Raj Patel"
+  },
+  {
+    "id": 25,
+    "header": "Maquettes de l'interface utilisateur",
+    "type": "Visuel",
+    "status": "En cours",
+    "target": "19",
+    "limit": "25",
+    "reviewer": "Leila Ahmadi"
+  },
+  {
+    "id": 26,
+    "header": "Schéma de base de données",
+    "type": "Contenu technique",
+    "status": "Terminé",
+    "target": "22",
+    "limit": "20",
+    "reviewer": "Thomas Wilson"
+  },
+  {
+    "id": 27,
+    "header": "Méthodologie de test",
+    "type": "Contenu technique",
+    "status": "En cours",
+    "target": "17",
+    "limit": "14",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 28,
+    "header": "Stratégie de déploiement",
+    "type": "Narratif",
+    "status": "Terminé",
+    "target": "26",
+    "limit": "30",
+    "reviewer": "Eddie Lake"
+  },
+  {
+    "id": 29,
+    "header": "Répartition du budget",
+    "type": "Financier",
+    "status": "En cours",
+    "target": "13",
+    "limit": "16",
+    "reviewer": "Jamik Tashpulatov"
+  },
+  {
+    "id": 30,
+    "header": "Analyse du marché",
+    "type": "Recherche",
+    "status": "Terminé",
+    "target": "29",
+    "limit": "32",
+    "reviewer": "Sophia Martinez"
+  },
+  {
+    "id": 31,
+    "header": "Comparaison des concurrents",
+    "type": "Recherche",
+    "status": "En cours",
+    "target": "21",
+    "limit": "19",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 32,
+    "header": "Plan de maintenance",
+    "type": "Contenu technique",
+    "status": "Terminé",
+    "target": "16",
+    "limit": "23",
+    "reviewer": "Alex Thompson"
+  },
+  {
+    "id": 33,
+    "header": "Personas utilisateurs",
+    "type": "Recherche",
+    "status": "En cours",
+    "target": "27",
+    "limit": "24",
+    "reviewer": "Nina Patel"
+  },
+  {
+    "id": 34,
+    "header": "Conformité en matière d'accessibilité",
+    "type": "Juridique",
+    "status": "Terminé",
+    "target": "18",
+    "limit": "21",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 35,
+    "header": "Indicateurs de performance",
+    "type": "Contenu technique",
+    "status": "En cours",
+    "target": "23",
+    "limit": "26",
+    "reviewer": "David Kim"
+  },
+  {
+    "id": 36,
+    "header": "Plan de reprise après sinistre",
+    "type": "Contenu technique",
+    "status": "Terminé",
+    "target": "14",
+    "limit": "17",
+    "reviewer": "Jamik Tashpulatov"
+  },
+  {
+    "id": 37,
+    "header": "Intégrations tierces",
+    "type": "Contenu technique",
+    "status": "En cours",
+    "target": "25",
+    "limit": "28",
+    "reviewer": "Eddie Lake"
+  },
+  {
+    "id": 38,
+    "header": "Synthèse des retours utilisateurs",
+    "type": "Recherche",
+    "status": "Terminé",
+    "target": "20",
+    "limit": "15",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 39,
+    "header": "Stratégie de localisation",
+    "type": "Narratif",
+    "status": "En cours",
+    "target": "12",
+    "limit": "19",
+    "reviewer": "Maria Garcia"
+  },
+  {
+    "id": 40,
+    "header": "Compatibilité mobile",
+    "type": "Contenu technique",
+    "status": "Terminé",
+    "target": "28",
+    "limit": "31",
+    "reviewer": "James Wilson"
+  },
+  {
+    "id": 41,
+    "header": "Plan de migration des données",
+    "type": "Contenu technique",
+    "status": "En cours",
+    "target": "19",
+    "limit": "22",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 42,
+    "header": "Protocoles d'assurance qualité",
+    "type": "Contenu technique",
+    "status": "Terminé",
+    "target": "30",
+    "limit": "33",
+    "reviewer": "Priya Singh"
+  },
+  {
+    "id": 43,
+    "header": "Analyse des parties prenantes",
+    "type": "Recherche",
+    "status": "En cours",
+    "target": "11",
+    "limit": "14",
+    "reviewer": "Eddie Lake"
+  },
+  {
+    "id": 44,
+    "header": "Évaluation de l'impact environnemental",
+    "type": "Recherche",
+    "status": "Terminé",
+    "target": "24",
+    "limit": "27",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 45,
+    "header": "Droits de propriété intellectuelle",
+    "type": "Juridique",
+    "status": "En cours",
+    "target": "17",
+    "limit": "20",
+    "reviewer": "Sarah Johnson"
+  },
+  {
+    "id": 46,
+    "header": "Cadre de support client",
+    "type": "Narratif",
+    "status": "Terminé",
+    "target": "22",
+    "limit": "25",
+    "reviewer": "Jamik Tashpulatov"
+  },
+  {
+    "id": 47,
+    "header": "Stratégie de contrôle de version",
+    "type": "Contenu technique",
+    "status": "En cours",
+    "target": "15",
+    "limit": "18",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 48,
+    "header": "Pipeline d'intégration continue",
+    "type": "Contenu technique",
+    "status": "Terminé",
+    "target": "26",
+    "limit": "29",
+    "reviewer": "Michael Chen"
+  },
+  {
+    "id": 49,
+    "header": "Conformité réglementaire",
+    "type": "Juridique",
+    "status": "En cours",
+    "target": "13",
+    "limit": "16",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 50,
+    "header": "Système d'authentification utilisateur",
+    "type": "Contenu technique",
+    "status": "Terminé",
+    "target": "28",
+    "limit": "31",
+    "reviewer": "Eddie Lake"
+  },
+  {
+    "id": 51,
+    "header": "Cadre d'analyse des données",
+    "type": "Contenu technique",
+    "status": "En cours",
+    "target": "21",
+    "limit": "24",
+    "reviewer": "Jamik Tashpulatov"
+  },
+  {
+    "id": 52,
+    "header": "Infrastructure cloud",
+    "type": "Contenu technique",
+    "status": "Terminé",
+    "target": "16",
+    "limit": "19",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 53,
+    "header": "Mesures de sécurité réseau",
+    "type": "Contenu technique",
+    "status": "En cours",
+    "target": "29",
+    "limit": "32",
+    "reviewer": "Lisa Wong"
+  },
+  {
+    "id": 54,
+    "header": "Calendrier du projet",
+    "type": "Planification",
+    "status": "Terminé",
+    "target": "14",
+    "limit": "17",
+    "reviewer": "Eddie Lake"
+  },
+  {
+    "id": 55,
+    "header": "Allocation des ressources",
+    "type": "Planification",
+    "status": "En cours",
+    "target": "27",
+    "limit": "30",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 56,
+    "header": "Structure et rôles de l'équipe",
+    "type": "Planification",
+    "status": "Terminé",
+    "target": "20",
+    "limit": "23",
+    "reviewer": "Jamik Tashpulatov"
+  },
+  {
+    "id": 57,
+    "header": "Protocoles de communication",
+    "type": "Planification",
+    "status": "En cours",
+    "target": "15",
+    "limit": "18",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 58,
+    "header": "Indicateurs de réussite",
+    "type": "Planification",
+    "status": "Terminé",
+    "target": "30",
+    "limit": "33",
+    "reviewer": "Eddie Lake"
+  },
+  {
+    "id": 59,
+    "header": "Prise en charge de l'internationalisation",
+    "type": "Contenu technique",
+    "status": "En cours",
+    "target": "23",
+    "limit": "26",
+    "reviewer": "Jamik Tashpulatov"
+  },
+  {
+    "id": 60,
+    "header": "Procédures de sauvegarde et de récupération",
+    "type": "Contenu technique",
+    "status": "Terminé",
+    "target": "18",
+    "limit": "21",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 61,
+    "header": "Système de surveillance et d'alertes",
+    "type": "Contenu technique",
+    "status": "En cours",
+    "target": "25",
+    "limit": "28",
+    "reviewer": "Daniel Park"
+  },
+  {
+    "id": 62,
+    "header": "Règles de revue de code",
+    "type": "Contenu technique",
+    "status": "Terminé",
+    "target": "12",
+    "limit": "15",
+    "reviewer": "Eddie Lake"
+  },
+  {
+    "id": 63,
+    "header": "Normes de documentation",
+    "type": "Contenu technique",
+    "status": "En cours",
+    "target": "27",
+    "limit": "30",
+    "reviewer": "Jamik Tashpulatov"
+  },
+  {
+    "id": 64,
+    "header": "Processus de gestion des versions",
+    "type": "Planification",
+    "status": "Terminé",
+    "target": "22",
+    "limit": "25",
+    "reviewer": "Attribuer un validateur"
+  },
+  {
+    "id": 65,
+    "header": "Matrice de priorisation des fonctionnalités",
+    "type": "Planification",
+    "status": "En cours",
+    "target": "19",
+    "limit": "22",
+    "reviewer": "Emma Davis"
+  },
+  {
+    "id": 66,
+    "header": "Évaluation de la dette technique",
+    "type": "Contenu technique",
+    "status": "Terminé",
+    "target": "24",
+    "limit": "27",
+    "reviewer": "Eddie Lake"
+  },
+  {
+    "id": 67,
+    "header": "Planification des capacités",
+    "type": "Planification",
+    "status": "En cours",
+    "target": "21",
+    "limit": "24",
+    "reviewer": "Jamik Tashpulatov"
+  },
+  {
+    "id": 68,
+    "header": "Accords de niveau de service",
+    "type": "Juridique",
+    "status": "Terminé",
+    "target": "26",
+    "limit": "29",
+    "reviewer": "Attribuer un validateur"
+  }
+]
