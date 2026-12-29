@@ -17,7 +17,6 @@ import {
   IconListDetails,
   IconReport,
   IconSearch,
-  IconSettings,
   IconUserCircle,
   IconUsers,
 } from "@tabler/icons-react";
@@ -48,11 +47,6 @@ const data = {
       title: "Compte",
       url: "/dashboard/account",
       icon: IconUserCircle,
-    },
-    {
-      title: "Paramètres",
-      url: "/dashboard/setting",
-      icon: IconSettings,
     },
     // {
     //   title: "Lifecycle",
