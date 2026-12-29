@@ -17,7 +17,8 @@ import { useRouter } from "next/navigation";
 
 import { authClient } from "@/lib/auth-client";
 import { Alert, AlertDescription } from "../ui/alert";
-import { Terminal } from "lucide-react";
+import { Terminal, X } from "lucide-react";
+import Link from "next/link";
 
 import { IconLoader } from "@tabler/icons-react";
 import { readProfilePhoto } from "@/lib/profile-photo";
@@ -86,7 +87,8 @@ export function SignupForm({
           setLoading(true);
         },
         onSuccess: (ctx) => {
-          router.push("/dashboard");
+          router.replace("/dashboard");
+          router.refresh();
         },
         onError: (ctx) => {
           setError(ctx.error.message);
@@ -98,7 +100,17 @@ export function SignupForm({
 
   return (
     <div className={cn("flex flex-col gap-6", className)} {...props}>
-      <Card>
+      <Card className="relative">
+        <Button
+          asChild
+          variant="ghost"
+          size="icon"
+          className="absolute top-3 right-3"
+        >
+          <Link href="/" aria-label="Retour à l'accueil">
+            <X />
+          </Link>
+        </Button>
         <CardHeader>
           <CardTitle>Créer un compte</CardTitle>
           <CardDescription>Commencez avec votre nouveau compte</CardDescription>
@@ -194,9 +206,6 @@ export function SignupForm({
                   ) : (
                     "Créer un compte"
                   )}
-                </Button>
-                <Button variant="outline" className="w-full">
-                  Créer un compte avec Google
                 </Button>
               </div>
             </div>

@@ -1,5 +1,6 @@
 "use client";
-import { useState } from "react";
+
+import { FormEvent, useState } from "react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import {
@@ -15,8 +16,9 @@ import { Label } from "@/components/ui/label";
 import { useRouter } from "next/navigation";
 
 import { authClient } from "@/lib/auth-client";
-import { Alert, AlertDescription, AlertTitle } from "../ui/alert";
-import { Terminal } from "lucide-react";
+import { Alert, AlertDescription } from "../ui/alert";
+import { Terminal, X } from "lucide-react";
+import Link from "next/link";
 
 import { IconLoader } from "@tabler/icons-react";
 
@@ -32,10 +34,10 @@ export function LoginForm({
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 
-  async function handleSubmit(e: any) {
+  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
 
-    const { data, error } = await authClient.signIn.email(
+    await authClient.signIn.email(
       {
         /**
          * The user email
@@ -59,7 +61,9 @@ export function LoginForm({
         onRequest: (ctx) => {
           setLoading(true);
         },
-        onSuccess: (ctx) => {
+        onSuccess: () => {
+          router.replace("/dashboard");
+          router.refresh();
         },
         onError: (ctx) => {
           setError(ctx.error.message);
@@ -71,12 +75,19 @@ export function LoginForm({
 
   return (
     <div className={cn("flex flex-col gap-6", className)} {...props}>
-      <Card>
+      <Card className="relative">
+        <Button
+          asChild
+          variant="ghost"
+          size="icon"
+          className="absolute top-3 right-3"
+        >
+          <Link href="/" aria-label="Retour à l'accueil">
+            <X />
+          </Link>
+        </Button>
         <CardHeader>
-          <CardTitle>Connexion à votre compte</CardTitle>
-          <CardDescription>
-            Entrez votre adresse e-mail pour vous connecter à votre compte
-          </CardDescription>
+          <CardTitle className="text-center">Connexion à votre compte</CardTitle>
         </CardHeader>
         <CardContent>
           {error && (
@@ -124,9 +135,6 @@ export function LoginForm({
                   ) : (
                     "Se connecter"
                   )}
-                </Button>
-                <Button variant="outline" className="w-full">
-                  Se connecter avec Google
                 </Button>
               </div>
             </div>

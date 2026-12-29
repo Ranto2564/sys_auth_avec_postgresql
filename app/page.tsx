@@ -4,6 +4,7 @@ import { headers } from "next/headers";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { ModeToggle } from "@/components/mode-toggle";
+import { HomeMouseBackground } from "@/components/home-mouse-background";
 import {
   IconChevronRight,
   IconLockSquareRoundedFilled,
@@ -16,7 +17,8 @@ export default async function page() {
   });
 
   return (
-    <div className="flex min-h-screen flex-col">
+    <div className="relative isolate flex min-h-screen flex-col overflow-hidden">
+      <HomeMouseBackground />
       <header className="border-b">
         <div className="container  flex h-16 items-center justify-between">
           <div className="flex items-center ">
